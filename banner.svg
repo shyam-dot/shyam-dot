@@ -1,122 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Shyam R S, software developer in Chennai" xmlns:c2pa="http://c2pa.org/manifest">
-<style>.r{stroke:#666;stroke-width:3;fill:none;stroke-dasharray:2 10;stroke-linecap:round;animation:m 1.6s linear infinite}@keyframes m{to{stroke-dashoffset:-24}}@media(prefers-reduced-motion:reduce){.r{animation:none}}</style>
-<rect width="1200" height="340" rx="20" fill="#000"/>
-<circle cx="87" cy="80" r="6.4" fill="#fff"/>
-<circle cx="104" cy="80" r="6.4" fill="#fff"/>
-<circle cx="121" cy="80" r="6.4" fill="#fff"/>
-<circle cx="138" cy="80" r="6.4" fill="#fff"/>
-<circle cx="70" cy="97" r="6.4" fill="#fff"/>
-<circle cx="70" cy="114" r="6.4" fill="#fff"/>
-<circle cx="87" cy="131" r="6.4" fill="#fff"/>
-<circle cx="104" cy="131" r="6.4" fill="#fff"/>
-<circle cx="121" cy="131" r="6.4" fill="#fff"/>
-<circle cx="138" cy="148" r="6.4" fill="#fff"/>
-<circle cx="138" cy="165" r="6.4" fill="#fff"/>
-<circle cx="70" cy="182" r="6.4" fill="#fff"/>
-<circle cx="87" cy="182" r="6.4" fill="#fff"/>
-<circle cx="104" cy="182" r="6.4" fill="#fff"/>
-<circle cx="121" cy="182" r="6.4" fill="#fff"/>
-<circle cx="168" cy="80" r="6.4" fill="#fff"/>
-<circle cx="236" cy="80" r="6.4" fill="#fff"/>
-<circle cx="168" cy="97" r="6.4" fill="#fff"/>
-<circle cx="236" cy="97" r="6.4" fill="#fff"/>
-<circle cx="168" cy="114" r="6.4" fill="#fff"/>
-<circle cx="236" cy="114" r="6.4" fill="#fff"/>
-<circle cx="168" cy="131" r="6.4" fill="#fff"/>
-<circle cx="185" cy="131" r="6.4" fill="#fff"/>
-<circle cx="202" cy="131" r="6.4" fill="#fff"/>
-<circle cx="219" cy="131" r="6.4" fill="#fff"/>
-<circle cx="236" cy="131" r="6.4" fill="#fff"/>
-<circle cx="168" cy="148" r="6.4" fill="#fff"/>
-<circle cx="236" cy="148" r="6.4" fill="#fff"/>
-<circle cx="168" cy="165" r="6.4" fill="#fff"/>
-<circle cx="236" cy="165" r="6.4" fill="#fff"/>
-<circle cx="168" cy="182" r="6.4" fill="#fff"/>
-<circle cx="236" cy="182" r="6.4" fill="#fff"/>
-<circle cx="266" cy="80" r="6.4" fill="#fff"/>
-<circle cx="334" cy="80" r="6.4" fill="#fff"/>
-<circle cx="266" cy="97" r="6.4" fill="#fff"/>
-<circle cx="334" cy="97" r="6.4" fill="#fff"/>
-<circle cx="283" cy="114" r="6.4" fill="#fff"/>
-<circle cx="317" cy="114" r="6.4" fill="#fff"/>
-<circle cx="300" cy="131" r="6.4" fill="#fff"/>
-<circle cx="300" cy="148" r="6.4" fill="#fff"/>
-<circle cx="300" cy="165" r="6.4" fill="#fff"/>
-<circle cx="300" cy="182" r="6.4" fill="#fff"/>
-<circle cx="381" cy="80" r="6.4" fill="#fff"/>
-<circle cx="398" cy="80" r="6.4" fill="#fff"/>
-<circle cx="415" cy="80" r="6.4" fill="#fff"/>
-<circle cx="364" cy="97" r="6.4" fill="#fff"/>
-<circle cx="432" cy="97" r="6.4" fill="#fff"/>
-<circle cx="364" cy="114" r="6.4" fill="#fff"/>
-<circle cx="432" cy="114" r="6.4" fill="#fff"/>
-<circle cx="364" cy="131" r="6.4" fill="#fff"/>
-<circle cx="381" cy="131" r="6.4" fill="#fff"/>
-<circle cx="398" cy="131" r="6.4" fill="#fff"/>
-<circle cx="415" cy="131" r="6.4" fill="#fff"/>
-<circle cx="432" cy="131" r="6.4" fill="#fff"/>
-<circle cx="364" cy="148" r="6.4" fill="#fff"/>
-<circle cx="432" cy="148" r="6.4" fill="#fff"/>
-<circle cx="364" cy="165" r="6.4" fill="#fff"/>
-<circle cx="432" cy="165" r="6.4" fill="#fff"/>
-<circle cx="364" cy="182" r="6.4" fill="#fff"/>
-<circle cx="432" cy="182" r="6.4" fill="#fff"/>
-<circle cx="462" cy="80" r="6.4" fill="#fff"/>
-<circle cx="530" cy="80" r="6.4" fill="#fff"/>
-<circle cx="462" cy="97" r="6.4" fill="#fff"/>
-<circle cx="479" cy="97" r="6.4" fill="#fff"/>
-<circle cx="513" cy="97" r="6.4" fill="#fff"/>
-<circle cx="530" cy="97" r="6.4" fill="#fff"/>
-<circle cx="462" cy="114" r="6.4" fill="#fff"/>
-<circle cx="496" cy="114" r="6.4" fill="#fff"/>
-<circle cx="530" cy="114" r="6.4" fill="#fff"/>
-<circle cx="462" cy="131" r="6.4" fill="#fff"/>
-<circle cx="496" cy="131" r="6.4" fill="#fff"/>
-<circle cx="530" cy="131" r="6.4" fill="#fff"/>
-<circle cx="462" cy="148" r="6.4" fill="#fff"/>
-<circle cx="530" cy="148" r="6.4" fill="#fff"/>
-<circle cx="462" cy="165" r="6.4" fill="#fff"/>
-<circle cx="530" cy="165" r="6.4" fill="#fff"/>
-<circle cx="462" cy="182" r="6.4" fill="#fff"/>
-<circle cx="530" cy="182" r="6.4" fill="#fff"/>
-<circle cx="596" cy="80" r="6.4" fill="#fff"/>
-<circle cx="613" cy="80" r="6.4" fill="#fff"/>
-<circle cx="630" cy="80" r="6.4" fill="#fff"/>
-<circle cx="647" cy="80" r="6.4" fill="#fff"/>
-<circle cx="596" cy="97" r="6.4" fill="#fff"/>
-<circle cx="664" cy="97" r="6.4" fill="#fff"/>
-<circle cx="596" cy="114" r="6.4" fill="#fff"/>
-<circle cx="664" cy="114" r="6.4" fill="#fff"/>
-<circle cx="596" cy="131" r="6.4" fill="#fff"/>
-<circle cx="613" cy="131" r="6.4" fill="#fff"/>
-<circle cx="630" cy="131" r="6.4" fill="#fff"/>
-<circle cx="647" cy="131" r="6.4" fill="#fff"/>
-<circle cx="596" cy="148" r="6.4" fill="#fff"/>
-<circle cx="630" cy="148" r="6.4" fill="#fff"/>
-<circle cx="596" cy="165" r="6.4" fill="#fff"/>
-<circle cx="647" cy="165" r="6.4" fill="#fff"/>
-<circle cx="596" cy="182" r="6.4" fill="#fff"/>
-<circle cx="664" cy="182" r="6.4" fill="#fff"/>
-<circle cx="747" cy="80" r="6.4" fill="#fff"/>
-<circle cx="764" cy="80" r="6.4" fill="#fff"/>
-<circle cx="781" cy="80" r="6.4" fill="#fff"/>
-<circle cx="798" cy="80" r="6.4" fill="#fff"/>
-<circle cx="730" cy="97" r="6.4" fill="#fff"/>
-<circle cx="730" cy="114" r="6.4" fill="#fff"/>
-<circle cx="747" cy="131" r="6.4" fill="#fff"/>
-<circle cx="764" cy="131" r="6.4" fill="#fff"/>
-<circle cx="781" cy="131" r="6.4" fill="#fff"/>
-<circle cx="798" cy="148" r="6.4" fill="#fff"/>
-<circle cx="798" cy="165" r="6.4" fill="#fff"/>
-<circle cx="730" cy="182" r="6.4" fill="#fff"/>
-<circle cx="747" cy="182" r="6.4" fill="#fff"/>
-<circle cx="764" cy="182" r="6.4" fill="#fff"/>
-<circle cx="781" cy="182" r="6.4" fill="#fff"/>
-<g font-family="Helvetica,Arial,sans-serif" font-size="25" fill="#bbb"><text x="66" y="246">I build web apps. Third-year CSE student in Chennai.</text></g>
-<path class="r" d="M905 62 C 990 70, 970 170, 1055 170"/>
-<path class="r" d="M1150 70 C 1150 130, 1100 170, 1055 170"/>
-<path class="r" d="M940 290 C 960 220, 1000 170, 1055 170"/>
-<circle cx="905" cy="62" r="9" fill="#fff"/>
-<circle cx="1150" cy="70" r="9" fill="#fff"/>
-<circle cx="940" cy="290" r="9" fill="#fff"/>
-<circle cx="1055" cy="170" r="15" fill="#e5232b"/><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjNjRjMTk0MC1kYTlmLTQyMjUtODhlYS01YTQwZWZiNmY3MjQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGLyX3rVOHpp/4HPxvZGLKgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxODI2YzNiYy0wM2EzLTQ0Y2EtYWQ4Zi0wYWRmMGQ4ZmYyYThscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoOPTihg+2xuNtcT5yw/peEAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggC++GGetPyTi437Itn2jVnpwg68WvlYx1/TOrISuu/WikZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaL7c/y3jnuO1gwVxYYutBUIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHo59NFGhn6sSHO2LOgq/J4hPpmVUtmP//AlPhTYlNVfZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRiNZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmM2NGMxOTQwLWRhOWYtNDIyNS04OGVhLTVhNDBlZmI2ZjcyNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjUzY2FhM2Q0LTVkNGYtNGJmNS04NTI3LWU4MGJlY2Q1YmFhYnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAL74YZ60/JOLjfsi2faNWenCDrxa+VjHX9M6shK679aKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg80TlnDA1SrXEMq+W+70W6BNf2bDBREHh1O6nCgwHJIaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggvwrZYQi1ygfZNauv9IWc11ktUuHFeqTUAMafhqSETFl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKKY6k1MnRcAIbwbx/DS+MGUSMRvnzfYjGvLuk8SQK0ROQjrxan0EkA+S9+5POF8GQ4WPTKRWeXpqz4Pnj3D+GE=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Shyam R S</title>
+  <desc id="desc">A software engineering banner with a geometric network illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#101b30"/><stop offset=".58" stop-color="#0b1323"/><stop offset="1" stop-color="#102b35"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="1" y2="0">
+      <stop stop-color="#50e3b0"/><stop offset="1" stop-color="#64a5ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#b4cce1" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+  <path d="M0 335H1200" stroke="#76a7bb" stroke-opacity=".25"/>
+  <rect x="54" y="48" width="7" height="34" rx="3.5" fill="url(#accent)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="76" y="70" fill="#70e5bc" font-size="16" font-weight="700" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+    <text x="51" y="160" fill="#f4f7ff" font-size="82" font-weight="800" letter-spacing="-4">Shyam R S</text>
+    <text x="56" y="211" fill="#c2d1e3" font-size="27" font-weight="500">I build tools that solve real problems.</text>
+    <text x="57" y="292" fill="#91a9be" font-size="16" letter-spacing="1.5">CSE ’28  /  CHENNAI  /  SOFTWARE DEVELOPMENT</text>
+  </g>
+  <g fill="none" stroke-linejoin="round">
+    <path d="M776 183 951 85 1126 183 951 281Z" stroke="#4de3b1" stroke-width="2.5"/>
+    <path d="M776 207 951 109 1126 207 951 305Z" stroke="#59c9bd" stroke-width="2" opacity=".85"/>
+    <path d="M776 231 951 133 1126 231 951 329Z" stroke="#64a5ff" stroke-width="2" opacity=".7"/>
+    <path d="M816 183 951 108 1086 183 951 258Z M859 183 951 132 1043 183 951 234Z" stroke="#76d8c4" stroke-opacity=".55"/>
+    <path d="M951 85V48H1034 M1126 183H1161V131 M776 183H739V143 M951 281V311" stroke="#78b7c8" stroke-opacity=".7" stroke-width="1.5"/>
+    <path d="M905 183 951 157 997 183 951 209Z" fill="#53e3b0" fill-opacity=".16" stroke="#7df3cb" stroke-width="2"/>
+  </g>
+  <g fill="#76edc2">
+    <circle cx="776" cy="183" r="5"/><circle cx="951" cy="85" r="5"/>
+    <circle cx="1126" cy="183" r="5"/><circle cx="951" cy="281" r="5"/>
+    <circle cx="1034" cy="48" r="3"/><circle cx="739" cy="143" r="3"/>
+  </g>
+</svg>

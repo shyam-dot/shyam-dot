@@ -1,44 +1,81 @@
 <p align="center">
-  <img src="banner.svg" alt="Shyam R S. I build web apps. Third-year CSE student in Chennai." width="100%">
+  <img src="banner.svg" alt="Shyam R S — I build tools that solve real problems" width="100%">
 </p>
- 
+
 <p align="center">
-  <a href="https://portfolio-shyam-dots-projects.vercel.app">Portfolio</a> &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/shyam013/">LinkedIn</a> &nbsp;&nbsp;
-  <a href="mailto:shyamshyamshyam13@gmail.com">Email</a>
+  <a href="https://portfolio-shyam-dots-projects.vercel.app"><b>Portfolio</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/shyam013/"><b>LinkedIn</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/Shyam__13/"><b>LeetCode</b></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.hackerrank.com/profile/h243115104106"><b>HackerRank</b></a>
+  &nbsp; · &nbsp;
+  <a href="mailto:shyamshyamshyam13@gmail.com"><b>Email</b></a>
 </p>
- 
+
 ## Hi, I’m Shyam
- 
-I’m studying Computer Science and Engineering at Meenakshi Sundararajan Engineering College (2024–2028). Most of what I know, I learned by building things and then fixing them.
- 
-Right now I’m working on Java and data structures, and I’m looking for software development internships.
- 
-## Things I’ve built
- 
+
+I build web apps that turn messy inputs into useful decisions. My projects range from finding a fair meeting spot for a group to explaining a small business’s credit score.
+
+I’m a Computer Science and Engineering student at Meenakshi Sundararajan Engineering College, Chennai (2024–2028). I’m currently sharpening my Java and data structures skills and looking for software development internships.
+
+## Featured builds
+
+### 01 · [SmartMeetPoint](https://github.com/shyam-dot/smartmeetpoint)
+
+**A fair meeting spot for everyone.** Compare travel times from each person’s starting point, rank venues by total time and longest journey, and explore routes on an interactive map.
+
+`React` · `MapLibre GL JS` · `OpenFreeMap` · `Geoapify`
+
+[Explore the live app](https://smartmeetpoint.vercel.app)
+
+### 02 · [CreditDNA](https://github.com/shyam-dot/CreditDNA)
+
+**Explainable credit scoring for small businesses.** Explore financial resilience across five dimensions and see how a business responds to financial shocks.
+
+`React` · `FastAPI` · `Firebase` · `Machine learning`
+
+[Explore the live app](https://credit-dna-chi.vercel.app)
+
+### 03 · [CloudTrim](https://github.com/shyam-dot/AI-Cloud-Cost-Optimizer)
+
+**Cloud cost insights with local explanations.** Analyze usage, identify potential savings, and explain recommendations with a local language model.
+
+`TypeScript` · `React` · `Python`
+
+[Explore the live dashboard](https://frontend-omega-seven-99.vercel.app)
+
+## More projects
+
 | Project | What it does | Built with |
-|---|---|---|
-| [**SmartMeetPoint**](https://github.com/shyam-dot/smartmeetpoint) <br> [Live](https://smartmeetpoint.vercel.app) | Finds a fair place for a group to meet by comparing real travel times | React, MapLibre, Geoapify |
-| [**CreditDNA**](https://github.com/shyam-dot/CreditDNA) <br> [Live](https://credit-dna-chi.vercel.app) | Explainable credit scoring for small businesses with little credit history | React, FastAPI, Firebase, ML |
-| [**CloudTrim**](https://github.com/shyam-dot/AI-Cloud-Cost-Optimizer) <br> [Live](https://frontend-omega-seven-99.vercel.app) | Finds cloud cost savings and explains them with a local LLM | TypeScript, React, Python |
-| [**Fraud detection**](https://github.com/shyam-dot/fraud-detection) | Compares three models that flag fraudulent card transactions | React, FastAPI |
-| [**Campus Lost & Found**](https://github.com/shyam-dot/SmartRecoveryNetwork) | Matches lost and found items using photos and text | MongoDB, Express, React, Node.js |
-| [**Finance Tracker**](https://github.com/shyam-dot/monthly-expenses) <br> [Live](https://monthly-expenses-virid.vercel.app) | Tracks daily spending, income and savings on your phone | React, Firestore |
-| [**PDF Teacher**](https://github.com/shyam-dot/Pdf-Teacher) | Answers questions using only the PDFs you upload | Python, Gemini |
- 
-## What I work with
- 
-| | |
-|---|---|
+| --- | --- | --- |
+| [Fraud detection](https://github.com/shyam-dot/fraud-detection) | Compares three models for flagging fraudulent card transactions | Python, Flask, scikit-learn |
+| [Campus Lost & Found](https://github.com/shyam-dot/SmartRecoveryNetwork) | Matches lost and found items using photos and text | MongoDB, Express, React, Node.js |
+| [Finance Tracker](https://github.com/shyam-dot/monthly-expenses) · [Live](https://monthly-expenses-virid.vercel.app) | Tracks daily spending, income, and savings on your phone | React, Firestore |
+| [PDF Teacher](https://github.com/shyam-dot/Pdf-Teacher) · [Live](https://pdf-teacher-phi.vercel.app) | Answers questions using the PDFs you upload | Python, Gemini |
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
 | Languages | Java, Python, JavaScript, TypeScript, C |
 | Web | React, Node.js, Express, FastAPI |
 | Data | MySQL, MongoDB, Firebase |
-| Tools | Git, GitHub, Vercel, Leaflet |
- 
-## Outside the code
- 
-- 2nd place, GenCoders Hackathon at Agni College of Technology
-- Won a debugging competition and took 2nd place in paper presentation at Velammal Institute of Technology
-- Machine learning and data analytics intern at OneYes Infotech (Dec 2025 to Jan 2026)
-- I play chess, and I’ve won a competition at it
- 
+| Tools | Git, GitHub, Vercel, MapLibre |
+
+## Experience & recognition
+
+- **Machine Learning and Data Analytics Intern** · OneYes Infotech · Dec 2025–Jan 2026
+- **2nd place** · GenCoders Hackathon · Agni College of Technology
+- **Winner, debugging competition** and **2nd place, paper presentation** · Velammal Institute of Technology
+- **[HackerRank](https://www.hackerrank.com/profile/h243115104106)** · Problem Solving and Java badges
+- **LeetCode** · [Coding profile](https://leetcode.com/u/Shyam__13/)
+- **Chess competition winner** · BratzLife Fitness Studio
+
+---
+
+<p align="center">
+  Have a software development internship or a project to discuss?<br>
+  <a href="mailto:shyamshyamshyam13@gmail.com"><b>Let’s get in touch</b></a>
+</p>
